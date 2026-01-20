@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files
+data/raw/
+data/processed/
+
+# Models
+src/models/*.pkl
+src/models/*.joblib
+
+# Logs
+src/evaluation/utils/*.log
+
+# Reports (optional, can add after creating)
+reports/figures/
+
+# OS-specific
+.DS_Store
+Thumbs.db
